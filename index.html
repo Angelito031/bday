@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Happy Birthday, Phomella! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="confetti-container"></div>
+
+    <main class="container">
+        <section class="welcome-section">
+            <h1 class="bounce">Happy Birthday, Phomella!</h1>
+            <p class="message">Wishing you joy, laughter, and endless happiness today!</p>
+            <button id="pop-button" class="cta-button">🎉 Click to Start the Party! 🎉</button>
+        </section>
+
+        <section class="cake-section">
+            <h2>Make a Wish!</h2>
+            <div class="cake-wrapper" id="cake-wrapper">
+                <div class="candle" id="candle-1"></div>
+                <div class="candle" id="candle-2"></div>
+                <div class="candle" id="candle-3"></div>
+                <div class="candle" id="candle-4"></div>
+                <div class="cake-body"></div>
+                <div class="cake-plate"></div>
+            </div>
+            <button id="candle-button" class="cta-button">Blow Out the Candles!</button>
+        </section>
+
+        <section class="message-board">
+            <h2>Send Phomella a Wish!</h2>
+            <div class="input-group">
+                <input type="text" id="wish-name" placeholder="Your Name" required>
+                <textarea id="wish-text" placeholder="Your Birthday Wish..." rows="3" required></textarea>
+                <button id="send-wish-button" class="cta-button">Send Wish!</button>
+            </div>
+            <div class="wishes-display" id="wishes-display">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
